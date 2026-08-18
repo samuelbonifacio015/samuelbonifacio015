@@ -7,10 +7,10 @@ const Samuel = {
   role: "Software Engineer",
   focus: "Full Stack Development",
   current: [
-    "Improving my workflow automatization with Hermes Agent",
-    "Building Klippr with JetPack Compose (Kotlin)",
-    "Building LlamIA (personal startup)"
-    "Improving my Obsidian vault as my second brain",
+    "Testing MaquinariasJYS before pushing to prod",
+    "Working in Freelance Projects",
+    "Building FUTeate (comming soon)..."
+    "New semester :D",
   ]
 };
 ```
