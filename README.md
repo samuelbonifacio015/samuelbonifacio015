@@ -44,10 +44,10 @@ const Samuel = {
 
 <div align="center">
   <h3>Languages & Frameworks</h3>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,typescript,python,django,java,spring,cpp,cs,dotnet,html,css,react,vue,angular,tailwind,nextjs,dart,flutter,kotlin,astro" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,typescript,python,django,java,spring,cpp,cs,dotnet,html,css,react,vue,angular,tailwind,nextjs,dart,flutter,kotlin,astro,php,laravel,arduino" />
   
   <h3>Tools & Databases</h3>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,git,github,docker,figma,obsidian,vscode,linux,arch,bash,postman" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,redis,git,github,docker,figma,obsidian,vscode,linux,arch,bash,postman" />
 </div>
 
 <div align="center">
