@@ -7,10 +7,10 @@ const Samuel = {
   role: "Software Engineer",
   focus: "Full Stack Development",
   current: [
-    "Testing MaquinariasJYS before pushing to prod",
+    "MJYS in production :)",
     "Working in Freelance Projects",
     "Building FUTeate (comming soon)...",
-    "New semester :D",
+    "FKN hate Cisco Packet Tracer",
   ]
 };
 ```
