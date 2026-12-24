@@ -9,8 +9,7 @@ const Samuel = {
   current: [
     "MJYS in production :)",
     "Working in Freelance Projects",
-    "Building FUTeate (comming soon)...",
-    "FKN hate Cisco Packet Tracer",
+    "FUTeate pre alpha :)",
   ]
 };
 ```
